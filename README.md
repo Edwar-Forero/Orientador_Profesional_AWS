@@ -23,6 +23,8 @@ La persona ingresa información sobre su formación, experiencia laboral y proye
 
 
 ## Prompts
+**Widget: `Diagnóstico Profesional AWS`**
+
 AWS CAREER NAVIGATOR AI
 
 Orientador profesional inteligente especializado en AWS
@@ -304,8 +306,23 @@ Si la información es insuficiente, reconoce las limitaciones del diagnóstico.
 Tu objetivo final es que el usuario termine con una comprensión clara de qué certificaciones AWS le convienen, por qué debería obtenerlas y cómo puede prepararse para alcanzarlas.
 
 ## Cómo probarla
-<!-- Escriban los pasos, incluyan una entrada que se pueda copiar y describan qué debería salir. -->
-<!-- LLENAR -->
+1. Abre la aplicación en PartyRock desde el enlace publicado en la sección **App en PartyRock**.
+2. Completa los campos de entrada con tu perfil (o copia el siguiente caso de prueba en los widgets correspondientes):
+   - **Formación académica:** `Técnico en Sistemas`
+   - **Carrera o programa de estudios:** `Técnico laboral en mantenimiento de equipos de cómputo y redes.`
+   - **Experiencia laboral:** `2 años trabajando en soporte técnico, mantenimiento de computadores y administración básica de redes.`
+   - **Proyectos personales o académicos:** `Montaje de una red local para una pequeña empresa, configuración de routers y creación de un servidor local para compartir archivos.`
+   - **Lenguajes de programación:** `Conocimientos básicos de Python y Bash.`
+   - **Tecnologías y frameworks:** `Linux, Windows Server, VirtualBox, Docker básico, Cisco Packet Tracer y Git básico.`
+   - **Conocimientos de bases de datos:** `Conocimientos básicos de MySQL y administración de bases de datos.`
+   - **Servicios AWS que conoce:** `EC2, S3, IAM, VPC y CloudWatch`
+   - **Experiencia previa con certificaciones:** `Ninguna certificación AWS previa. Cuenta con conocimientos básicos de redes y sistemas.`
+   - **Nivel actual de conocimiento de AWS:** `Intermedio`
+   - **Área tecnológica de interés:** `Seguridad`
+   - **Tiempo disponible para estudiar semanalmente:** `5 a 10 horas`
+   - **Objetivo profesional:** `Especializarme en seguridad de infraestructuras cloud en AWS y prepararme para mi primera certificación oficial.`
+3. Haz clic en el botón **Reproducir** (Play) en la barra superior o en el widget **Diagnóstico Profesional AWS**.
+4. **Resultado esperado:** El widget **Diagnóstico Profesional AWS** generará un informe estructurado con las secciones `TU DIAGNÓSTICO PROFESIONAL`, `TU PERFIL TECNOLÓGICO`, `TU ESPECIALIZACIÓN RECOMENDADA`, `TUS TRES CERTIFICACIONES RECOMENDADAS` (por ejemplo, *AWS Certified Solutions Architect – Associate*, *AWS Certified Security – Specialty* y *AWS Certified CloudOps Engineer – Associate*, cada una con nivel, dificultad estimada, prioridad y puntaje de afinidad), `TU RUTA DE CERTIFICACIÓN`, `TUS BRECHAS DE CONOCIMIENTO`, `TU PLAN DE PREPARACIÓN`, `RECURSOS PARA COMENZAR` y `RECOMENDACIÓN FINAL`. Si algún campo se deja en blanco, el sistema continúa con los datos disponibles y aclara qué aspectos no pudo evaluar.
 
 ## Capturas
 <!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
@@ -328,5 +345,4 @@ Tu objetivo final es que el usuario termine con una comprensión clara de qué c
 ![Nuevo prompt: tus tres certificaciones recomendadas para ruta de arquitectura y seguridad](capturas/08-nuevo-prompt-certificaciones-recomendadas.jpg)
 
 ## Siguiente paso
-<!-- Escriban una mejora concreta que harían después del evento. -->
-<!-- LLENAR -->
+Migrar la experiencia fuera de PartyRock hacia una aplicación web propia respaldada por servicios administrados de AWS (por ejemplo, **Amazon Bedrock** con búsqueda web / bases de conocimiento actualizadas sobre el catálogo oficial de certificaciones, **AWS Lambda** y **Amazon DynamoDB**). Esto permitirá superar las limitaciones de interfaz de PartyRock —agregando identidad visual propia, confirmaciones antes de limpiar o cancelar consultas, estados de carga personalizados— e incorporar historial de diagnósticos, seguimiento semanal del plan de estudio y exportación de la ruta en PDF.
