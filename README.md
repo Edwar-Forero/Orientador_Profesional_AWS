@@ -32,7 +32,23 @@
 
 ## Capturas
 <!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
-<!-- LLENAR -->
+![Bienvenida y campos iniciales del formulario](capturas/01-bienvenida-formulario.jpg)
+
+![Campos técnicos, experiencia, nivel de AWS y objetivo profesional](capturas/02-formulario-detalles.jpg)
+
+![Flujo de conexiones entre widgets en PartyRock](capturas/03-flujo-partyrock.jpg)
+
+![Diagnóstico Profesional AWS: certificaciones recomendadas](capturas/04-diagnostico-certificaciones.jpg)
+
+![Diagnóstico Profesional AWS: análisis de perfil tecnológico](capturas/05-diagnostico-perfil-tecnologico.jpg)
+
+**Prueba con el nuevo prompt (búsqueda web real habilitada en el widget de diagnóstico e interruptor para consulta en internet):**
+
+![Nuevo caso de prueba: formulario completado con perfil de infraestructura y seguridad en AWS](capturas/06-nuevo-prompt-formulario-seguridad.jpg)
+
+![Nuevo prompt en ejecución: sección Tu Diagnóstico Profesional en PartyRock](capturas/07-nuevo-prompt-diagnostico-profesional.jpg)
+
+![Nuevo prompt: tus tres certificaciones recomendadas para ruta de arquitectura y seguridad](capturas/08-nuevo-prompt-certificaciones-recomendadas.jpg)
 
 ## Siguiente paso
 <!-- Escriban una mejora concreta que harían después del evento. -->
